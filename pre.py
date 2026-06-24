@@ -5,8 +5,8 @@ from transformers import WhisperProcessor
 # ================= 使用示例 =================
 if __name__ == "__main__":
     # 请替换为你实际的 ONNX 模型路径
-    ENCODER_ONNX = "encoder_model.onnx"  # 确认路径是否正确
-    DECODER_ONNX = "decoder_model.onnx"  # 确认路径是否正确
+    ENCODER_ONNX = "encoder_model.onnx"
+    DECODER_ONNX = "decoder_model.onnx"
 
     # 1. 加载 Whisper 的处理器（用于提取特征）
     print("正在加载 Processor 和音频文件...")

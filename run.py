@@ -12,7 +12,7 @@ def run_whisper_onnx_inference(mel_input, encoder_path, decoder_path, model_name
     :param model_name: 用于加载对应 Tokenizer 的 HuggingFace 模型名称
     """
 
-    # 1. 初始化 ONNX 推理会话 (Inference Session)
+    # 1. 初始化 ONNX 推理会话 (Inference Session) 
     # 建议根据硬件配置 providers，例如 ['CUDAExecutionProvider', 'CPUExecutionProvider']
     encoder_sess = ort.InferenceSession(encoder_path, providers=['CPUExecutionProvider'])
     decoder_sess = ort.InferenceSession(decoder_path, providers=['CPUExecutionProvider'])
